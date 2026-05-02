@@ -1,0 +1,39 @@
+# Data pipeline specific requirements
+# These packages are needed for SP1 data processing stages
+
+# Quran and Arabic text processing
+quran-transcript>=0.1.0  # For phonemization and Tajweed rules
+
+# Audio processing and ML
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Dataset management
+datasets>=2.10.0  # HuggingFace datasets for CommonVoice
+huggingface-hub>=0.15.0
+
+# Audio enhancement
+rnnoise>=0.1.0  # Audio denoising
+silero-vad>=0.1.0  # Voice activity detection
+
+# Speech recognition for verification
+openai-whisper>=20230314  # For Tasmeea verification
+
+# FST processing (Linux only - will be handled separately)
+# openfst-python>=1.8.0
+
+# XML parsing for Quran text
+lxml>=4.9.0
+
+# Database for Tajweed index
+sqlite3  # Built-in Python module, no pip install needed
+
+# Progress tracking and parallel processing
+joblib>=1.3.0
+concurrent.futures  # Built-in Python module
+
+# Audio format conversion
+ffmpeg-python>=0.2.0
+
+# Checksum verification
+hashlib  # Built-in Python module

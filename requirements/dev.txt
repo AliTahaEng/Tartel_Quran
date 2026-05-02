@@ -1,0 +1,36 @@
+# Development and testing requirements
+# Tools for code quality, testing, and development workflow
+
+# Testing framework
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-xdist>=3.0.0  # Parallel test execution
+
+# Code quality and formatting
+black>=23.0.0
+isort>=5.12.0
+flake8>=6.0.0
+mypy>=1.0.0
+
+# Pre-commit hooks
+pre-commit>=3.0.0
+
+# Documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.2.0
+
+# Development tools
+jupyter>=1.0.0
+ipykernel>=6.0.0
+notebook>=6.5.0
+
+# Profiling and debugging
+line-profiler>=4.0.0
+memory-profiler>=0.61.0
+
+# Mocking for tests
+pytest-mock>=3.10.0
+
+# Type checking stubs
+types-requests>=2.31.0
+types-pyyaml>=6.0.0

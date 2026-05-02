@@ -430,4 +430,4 @@ MoshafAttributes config      → SP3 ErrorClassifier thresholds, SP5 settings
 2. **EveryAyah access:** Must be scraped from everyayah.com per-reciter; no single bulk download available. Script 04 handles this.
 3. **IqraEval dataset access:** Requires registration with competition organisers. Must be obtained before SP1 Stage 04.
 4. **Cloud GPU platform:** User confirmed access; specific platform TBD — training scripts written to be platform-agnostic (ESPnet2 + standard PyTorch).
-5. **OpenFST on Windows:** OpenFST is Linux-native; FST construction (SP1 Stage 08) must run on Linux cloud VM or via WSL2.
+5. **OpenFST on Windows:** OpenFST is Linux-native; FST construction (SP1 Stage 08) and ESPnet2 training (SP2) must run on a Linux cloud VM or WSL2. All other SP1 scripts (01–07, 09) and SP3–SP5 run natively on Windows. The project structure is designed so Linux-only stages are isolated to specific numbered scripts.

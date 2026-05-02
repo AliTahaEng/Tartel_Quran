@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/c/Users/alita/AppData/Local/Programs/Python/Python312/python update_plan.py)"
+    ]
+  }
+}

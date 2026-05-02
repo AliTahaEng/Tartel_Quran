@@ -1,0 +1,151 @@
+# Tartel Quran ESPnet2 Training Configuration
+# This file contains all parameters for the 3-stage training pipeline
+
+# Model Configuration
+model:
+  name: "tartel_quran_w2v_bert"
+  encoder: "facebook/w2v-bert-2.0"
+  ctc_heads:
+    phoneme:
+      vocab_size: 68  # IqraEval phoneme inventory
+      output_size: 768
+    sifat:
+      dimensions: 10  # 10 Sifat dimensions
+      output_size: 768
+  attention_decoder:
+    num_layers: 6
+    num_heads: 8
+    hidden_size: 768
+    dropout: 0.1
+  language_model:
+    order: 5  # 5-gram phoneme LM
+    vocab_size: 68
+
+# Training Configuration
+training:
+  output_dir: "exp"
+  stage: 1  # 1: Arabic adaptation, 2: Quranic recitation, 3: Error detection
+  max_epochs: 20
+  early_stopping_patience: 5
+  save_checkpoint_interval: 1
+  log_interval: 10
+  eval_interval: 1
+
+  # Stage-specific configurations
+  stages:
+    1:  # Arabic Adaptation (CommonVoice Arabic)
+      dataset: "commonvoice_arabic"
+      batch_size: 8
+      gradient_accumulation_steps: 4
+      learning_rate: 3e-5
+      warmup_steps: 1000
+      weight_decay: 0.01
+      lr_scheduler: "linear"
+      max_grad_norm: 5.0
+
+    2:  # Quranic Recitation (EveryAyah)
+      dataset: "everyayah"
+      batch_size: 4
+      gradient_accumulation_steps: 8
+      learning_rate: 1e-5
+      warmup_steps: 500
+      weight_decay: 0.01
+      lr_scheduler: "cosine"
+      max_grad_norm: 5.0
+
+    3:  # Mispronunciation Distinction (IqraEval)
+      dataset: "iqraeval"
+      batch_size: 2
+      gradient_accumulation_steps: 16
+      learning_rate: 5e-6
+      warmup_steps: 200
+      weight_decay: 0.01
+      lr_scheduler: "constant"
+      max_grad_norm: 5.0
+
+  # Loss weights for Multi-Level CTC
+  loss_weights:
+    phoneme_ctc: 1.0
+    sifat_ctc: 0.5
+    attention: 0.1
+    lm: 0.05
+
+# Data Configuration
+data:
+  train_manifest: "data/processed/manifests/train_manifest.json"
+  val_manifest: "data/processed/manifests/val_manifest.json"
+  test_manifest: "data/processed/manifests/test_manifest.json"
+
+  # Audio processing
+  audio:
+    sample_rate: 16000
+    normalize: true
+    spec_aug: true
+    spec_aug_time_warp: true
+    spec_aug_freq_mask: 27
+    spec_aug_time_mask: 100
+
+  # Text processing
+  text:
+    vocab_file: "data/processed/phonemes/vocab.txt"
+    blank_token: "<blank>"
+    unk_token: "<unk>"
+    pad_token: "<pad>"
+    sos_token: "<sos>"
+    eos_token: "<eos>"
+
+  # Sifat processing
+  sifat:
+    num_dimensions: 10
+    label_smoothing: 0.1
+
+# Evaluation Configuration
+evaluation:
+  metrics:
+    - "per"  # Phoneme Error Rate
+    - "wer"  # Word Error Rate
+    - "sifat_accuracy"  # Sifat prediction accuracy
+    - "tajweed_f1"  # Tajweed rule detection F1 score
+
+  # Test sets for evaluation
+  test_sets:
+    - "everyayah_test"
+    - "iqraeval_test"
+    - "commonvoice_test"
+
+# Inference Configuration
+inference:
+  beam_size: 10
+  ctc_weight: 0.5
+  lm_weight: 0.3
+  length_penalty: 0.1
+  max_len_ratio: 1.0
+
+  # Real-time processing
+  streaming:
+    chunk_size: 1280  # 80ms at 16kHz
+    left_context: 640
+    right_context: 0
+    stride: 320  # 20ms stride
+
+# Hardware Configuration
+hardware:
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
+  prefetch_factor: 2
+
+# Experiment Tracking
+tracking:
+  use_wandb: true
+  wandb_project: "tartel-quran"
+  wandb_entity: null
+  log_model: true
+  save_code: true
+
+# Debugging
+debug:
+  enable: false
+  num_debug_samples: 10
+  log_gradients: false
+  profile_memory: false

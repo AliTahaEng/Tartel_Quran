@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ':*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"from docx import Document; print\\('ok'\\)\")",
+      "Bash(pip show:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -c \"from docx import Document; print\\('ok'\\)\")",
+      "Bash(/c/Users/alita/AppData/Local/Programs/Python/Python312/python -m pip install python-docx -q)",
+      "Bash(/c/Users/alita/AppData/Local/Programs/Python/Python312/python -c \"from docx import Document; print\\('ok'\\)\")",
+      "Bash(/c/Users/alita/AppData/Local/Programs/Python/Python312/python -c ':*)",
+      "Bash(echo \"Done, exit: $?\")",
+      "Read(//tmp/**)",
+      "Read(//c/Users/alita/.claude/projects/c--Users-alita-Desktop-QSTP-AI-Agents-Tartel-Quran/memory/**)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:arxiv.org)"
+    ]
+  }
+}

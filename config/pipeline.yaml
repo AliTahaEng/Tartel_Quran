@@ -1,0 +1,123 @@
+# Tartel Quran Data Pipeline Configuration
+# This file contains all paths, URLs, thresholds, and configuration parameters
+# for the data pipeline stages (SP1)
+
+# Project paths
+paths:
+  project_root: "."
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  logs_dir: "logs"
+  reports_dir: "reports"
+
+# Quran text configuration
+quran:
+  tanzil_url: "https://tanzil.net/pub/quran-uthmani.xml"
+  imlaei_url: "https://tanzil.net/pub/quran-simple.xml"
+  expected_ayah_count: 6236
+  expected_word_count: 77430  # Approximate total words in Quran
+
+# Phonemizer configuration
+phonemizer:
+  benchmark_surahs: [1, 2, 3, 4, 5, 18, 36, 55, 67, 78]  # 10-surah validation set
+  qps_inventory_size: 43
+  iqraeval_inventory_size: 68
+  selected_inventory: "iqraeval"  # Based on benchmark results: "qps" or "iqraeval"
+
+# Tajweed index configuration
+tajweed_index:
+  db_path: "data/processed/tajweed_index.sqlite"
+  rule_categories:
+    - "noon_sakinah"
+    - "meem_sakinah"
+    - "qalqalah"
+    - "madd"
+    - "lam"
+    - "tafkheem_tarqeeq"
+    - "ghunnah"
+    - "waqf"
+
+# Dataset download configuration
+datasets:
+  everyayah:
+    base_url: "https://everyayah.com/data"
+    reciters:
+      - "AbdulBaset"
+      - "Minshawi"
+      - "Husary"
+      - "Alafasy"
+      - "Ghamidi"
+    formats: ["mp3", "ogg"]
+    checksum_verify: true
+
+  iqraeval:
+    registration_required: true
+    train_url: null  # To be filled after registration
+    tts_url: null    # To be filled after registration
+    expected_train_hours: 79
+    expected_tts_hours: 52
+
+  commonvoice:
+    language: "ar"
+    version: "11.0"
+    expected_hours: 100
+    use_huggingface: true
+
+# Audio preprocessing configuration
+audio:
+  target_sample_rate: 16000
+  channels: 1
+  bit_depth: 16
+  noise_reduction_enabled: true
+  vad:
+    threshold: 0.5
+    min_silence_duration_ms: 500
+    use_silero: true
+  denoising:
+    enabled: true
+    use_rnnoise: true
+    aggressiveness: 2
+  normalization:
+    enabled: true
+    target_level_db: -20.0
+
+# FST construction configuration
+fst:
+  beam_size: 10
+  canonical_weight: 1.0
+  substitution_weight: 0.3
+  insertion_weight: 0.1
+  deletion_weight: 0.1
+  use_openfst: true
+  compilation_flags: ["epsilon", "determinize", "minimize"]
+
+# Data splits configuration
+splits:
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  random_seed: 42
+  constraints:
+    no_speaker_overlap: true
+    balance_tajweed_rules: true
+    min_ayah_per_speaker: 10
+
+# Processing configuration
+processing:
+  max_workers: 4  # For parallel processing
+  chunk_size: 1000  # Process in batches
+  retry_attempts: 3
+  retry_delay_seconds: 5
+  log_level: "INFO"
+
+# Quality control
+quality:
+  tasmeea_similarity_threshold: 0.85
+  whisper_model: "base"
+  manifest_validation: true
+
+# Output formats
+output:
+  manifest_format: "jsonl"  # ESPnet2 compatible
+  audio_format: "wav"
+  compression: "none"  # or "flac" for space efficiency

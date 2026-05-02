@@ -1,0 +1,492 @@
+2026-04-15 10:02:18,798 - __main__ - INFO - Starting Quran text setup pipeline
+2026-04-15 10:02:18,798 - __main__ - INFO - Downloading quran-uthmani.xml from https://tanzil.net/pub/download/quran-uthmani.xml
+2026-04-15 10:02:19,200 - __main__ - ERROR - Failed to download quran-uthmani.xml: HTTP Error 404: Not Found
+2026-04-15 10:02:19,201 - __main__ - ERROR - Pipeline failed: HTTP Error 404: Not Found
+2026-04-15 10:05:16,887 - __main__ - INFO - Starting Quran text setup pipeline
+2026-04-15 10:05:16,887 - __main__ - INFO - Downloading quran-uthmani.xml from https://tanzil.net/download/quran-uthmani.xml
+2026-04-15 10:05:17,279 - __main__ - ERROR - Failed to download quran-uthmani.xml: HTTP Error 404: Not Found
+2026-04-15 10:05:17,284 - __main__ - ERROR - Pipeline failed: HTTP Error 404: Not Found
+2026-04-15 10:06:23,556 - __main__ - INFO - Starting Quran text setup pipeline
+2026-04-15 10:06:23,557 - __main__ - INFO - Downloading quran-uthmani.xml from https://tanzil.net/pub/quran-uthmani.xml
+2026-04-15 10:06:23,557 - __main__ - ERROR - Failed to download quran-uthmani.xml: No module named 'requests'
+2026-04-15 10:06:23,558 - __main__ - ERROR - Pipeline failed: No module named 'requests'
+2026-04-15 10:06:29,611 - __main__ - INFO - Starting Quran text setup pipeline
+2026-04-15 10:06:29,612 - __main__ - INFO - Downloading quran-uthmani.xml from https://tanzil.net/pub/quran-uthmani.xml
+2026-04-15 10:06:29,613 - __main__ - ERROR - Failed to download quran-uthmani.xml: No module named 'requests'
+2026-04-15 10:06:29,613 - __main__ - ERROR - Pipeline failed: No module named 'requests'
+2026-04-15 10:06:36,967 - __main__ - INFO - Starting Quran text setup pipeline
+2026-04-15 10:06:36,968 - __main__ - INFO - Downloading quran-uthmani.xml from https://tanzil.net/pub/quran-uthmani.xml
+2026-04-15 10:06:37,344 - __main__ - ERROR - Failed to download quran-uthmani.xml: HTTP Error 404: Not Found
+2026-04-15 10:06:37,344 - __main__ - ERROR - Pipeline failed: HTTP Error 404: Not Found
+2026-04-15 10:07:18,066 - __main__ - INFO - Starting Quran text setup pipeline
+2026-04-15 10:07:18,067 - __main__ - WARNING - Tanzil URL https://tanzil.net/pub/quran-uthmani.xml not accessible. Creating mock data for development.
+2026-04-15 10:07:18,069 - __main__ - INFO - Created mock quran-uthmani.xml for development
+2026-04-15 10:07:18,069 - __main__ - WARNING - Tanzil URL https://tanzil.net/pub/quran-simple.xml not accessible. Creating mock data for development.
+2026-04-15 10:07:18,071 - __main__ - INFO - Created mock quran-simple.xml for development
+2026-04-15 10:07:18,071 - __main__ - INFO - Parsing Quran XML from data\raw\quran_text\quran-uthmani.xml
+2026-04-15 10:07:18,073 - __main__ - INFO - Parsing Quran XML from data\raw\quran_text\quran-simple.xml
+2026-04-15 10:07:18,073 - __main__ - INFO - Merging Uthmani and Imlaei text variants
+2026-04-15 10:07:18,074 - __main__ - INFO - Validating processed Quran data
+2026-04-15 10:07:18,074 - __main__ - INFO - Validation completed: 10 ayaat processed
+2026-04-15 10:07:18,074 - __main__ - INFO - Saving processed data to data\processed\quran_text.json
+2026-04-15 10:07:18,075 - __main__ - INFO - Data saved successfully
+2026-04-15 10:07:18,075 - __main__ - INFO - Quran text setup completed successfully
+2026-04-15 10:29:48,573 - __main__ - INFO - Starting phonemizer benchmark pipeline
+2026-04-15 10:29:48,576 - __main__ - INFO - Loaded 10 ayaat from data\processed\quran_text.json
+2026-04-15 10:29:48,576 - __main__ - INFO - Filtered to 10 ayaat from 10 surahs
+2026-04-15 10:29:48,576 - __main__ - INFO - Running QPS phonemizer benchmark...
+2026-04-15 10:29:48,577 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,578 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,578 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,579 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,580 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,580 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,581 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,581 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,582 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,583 - __main__ - ERROR - QPS phonemizer error: No module named 'quran_transcript'
+2026-04-15 10:29:48,583 - __main__ - INFO - Running IqraEval phonemizer benchmark...
+2026-04-15 10:29:48,586 - __main__ - INFO - Saved raw results to data\processed\phonemizer_results.json
+2026-04-15 10:29:48,586 - __main__ - INFO - Benchmark report saved to reports\phonemizer_benchmark.md
+2026-04-15 10:29:48,586 - __main__ - INFO - Phonemizer benchmark completed successfully
+2026-04-15 10:30:21,005 - __main__ - INFO - Starting phonemizer benchmark pipeline
+2026-04-15 10:30:21,006 - __main__ - INFO - Loaded 10 ayaat from data\processed\quran_text.json
+2026-04-15 10:30:21,006 - __main__ - INFO - Filtered to 10 ayaat from 10 surahs
+2026-04-15 10:30:21,006 - __main__ - INFO - Running QPS phonemizer benchmark...
+2026-04-15 10:30:21,007 - __main__ - INFO - Running IqraEval phonemizer benchmark...
+2026-04-15 10:30:21,009 - __main__ - INFO - Saved raw results to data\processed\phonemizer_results.json
+2026-04-15 10:30:21,009 - __main__ - INFO - Benchmark report saved to reports\phonemizer_benchmark.md
+2026-04-15 10:30:21,009 - __main__ - INFO - Phonemizer benchmark completed successfully
+2026-04-15 10:31:20,515 - __main__ - INFO - Starting Tajweed index building pipeline
+2026-04-15 10:31:20,516 - __main__ - INFO - Loaded 10 ayaat from data\processed\quran_text.json
+2026-04-15 10:31:20,516 - __main__ - INFO - Building Tajweed rule index...
+2026-04-15 10:31:20,538 - __main__ - INFO - Database schema created
+2026-04-15 10:31:20,542 - __main__ - INFO - Saved 42 annotations to database
+2026-04-15 10:31:20,546 - __main__ - INFO - Saved 42 annotations to database
+2026-04-15 10:31:20,550 - __main__ - INFO - Saved 42 annotations to database
+2026-04-15 10:31:20,553 - __main__ - INFO - Saved 42 annotations to database
+2026-04-15 10:31:20,558 - __main__ - INFO - Saved 42 annotations to database
+2026-04-15 10:31:20,562 - __main__ - INFO - Saved 42 annotations to database
+2026-04-15 10:31:20,566 - __main__ - INFO - Saved 42 annotations to database
+2026-04-15 10:31:20,566 - __main__ - INFO - Saved 0 annotations to database
+2026-04-15 10:31:20,570 - __main__ - INFO - Saved 42 annotations to database
+2026-04-15 10:31:20,574 - __main__ - INFO - Saved 42 annotations to database
+2026-04-15 10:31:20,574 - __main__ - INFO - Tajweed index built successfully: 378 total annotations
+2026-04-15 10:31:20,574 - __main__ - INFO - Validating Tajweed index...
+2026-04-15 10:31:20,576 - __main__ - INFO - Severity distribution: {'jaliyy': 126, 'khafiyy': 252}
+2026-04-15 10:31:20,576 - __main__ - INFO - Validation passed: 378 annotations across 8 categories
+2026-04-15 10:31:20,577 - __main__ - INFO - Tajweed Index Statistics:
+2026-04-15 10:31:20,578 - __main__ - INFO -   total_annotations: 378
+2026-04-15 10:31:20,578 - __main__ - INFO -   annotations_per_category: {'madd': 189, 'ghunnah': 27, 'lam': 27, 'meem_sakinah': 27, 'noon_sakinah': 27, 'qalqalah': 27, 'tafkheem_tarqeeq': 27, 'waqf': 27}
+2026-04-15 10:31:20,578 - __main__ - INFO -   severity_distribution: {'jaliyy': 126, 'khafiyy': 252}
+2026-04-15 10:31:20,578 - __main__ - INFO -   rules_with_duration: 189
+2026-04-15 10:31:20,578 - __main__ - INFO -   nasalization_rules: 81
+2026-04-15 10:31:20,578 - __main__ - INFO - Tajweed index building completed successfully
+2026-04-15 10:34:20,936 - __main__ - INFO - Starting dataset download pipeline
+2026-04-15 10:34:20,936 - __main__ - INFO - Starting EveryAyah dataset download
+2026-04-15 10:34:20,964 - __main__ - INFO - Created mock EveryAyah data with 35 files
+2026-04-15 10:34:20,964 - __main__ - INFO - EveryAyah dataset download completed
+2026-04-15 10:34:20,964 - __main__ - INFO - Starting IqraEval dataset download
+2026-04-15 10:34:20,965 - __main__ - WARNING - IqraEval dataset requires registration with competition organizers
+2026-04-15 10:34:20,965 - __main__ - WARNING - Please obtain access and update config with download URLs
+2026-04-15 10:34:20,978 - __main__ - INFO - Created mock IqraEval data for development
+2026-04-15 10:34:20,979 - __main__ - INFO - Starting CommonVoice Arabic dataset download
+2026-04-15 10:34:20,980 - __main__ - ERROR - HuggingFace download failed: HuggingFace datasets not available
+2026-04-15 10:34:21,052 - __main__ - INFO - Created mock CommonVoice Arabic data for development
+2026-04-15 10:34:21,052 - __main__ - INFO - Verifying dataset downloads
+2026-04-15 10:34:21,053 - __main__ - INFO - All dataset downloads verified successfully
+2026-04-15 10:34:21,055 - __main__ - INFO - Dataset summary saved to data\raw\download_summary.json
+2026-04-15 10:34:21,055 - __main__ - INFO - Dataset download pipeline completed successfully
+2026-04-15 10:35:17,467 - __main__ - INFO - Starting audio preprocessing pipeline
+2026-04-15 10:35:17,469 - __main__ - INFO - Starting EveryAyah audio preprocessing
+2026-04-15 10:35:22,470 - __main__ - ERROR - Failed to process data\raw\everyayah\abdulbaset\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,515 - __main__ - ERROR - Failed to process data\raw\everyayah\abdulbaset\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,559 - __main__ - ERROR - Failed to process data\raw\everyayah\abdulbaset\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,604 - __main__ - ERROR - Failed to process data\raw\everyayah\abdulbaset\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,651 - __main__ - ERROR - Failed to process data\raw\everyayah\abdulbaset\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,698 - __main__ - ERROR - Failed to process data\raw\everyayah\abdulbaset\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,742 - __main__ - ERROR - Failed to process data\raw\everyayah\abdulbaset\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,790 - __main__ - ERROR - Failed to process data\raw\everyayah\minshawi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,843 - __main__ - ERROR - Failed to process data\raw\everyayah\minshawi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,893 - __main__ - ERROR - Failed to process data\raw\everyayah\minshawi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,943 - __main__ - ERROR - Failed to process data\raw\everyayah\minshawi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:22,993 - __main__ - ERROR - Failed to process data\raw\everyayah\minshawi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,038 - __main__ - ERROR - Failed to process data\raw\everyayah\minshawi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,086 - __main__ - ERROR - Failed to process data\raw\everyayah\minshawi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,136 - __main__ - ERROR - Failed to process data\raw\everyayah\husary\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,183 - __main__ - ERROR - Failed to process data\raw\everyayah\husary\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,227 - __main__ - ERROR - Failed to process data\raw\everyayah\husary\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,274 - __main__ - ERROR - Failed to process data\raw\everyayah\husary\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,321 - __main__ - ERROR - Failed to process data\raw\everyayah\husary\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,368 - __main__ - ERROR - Failed to process data\raw\everyayah\husary\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,416 - __main__ - ERROR - Failed to process data\raw\everyayah\husary\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,461 - __main__ - ERROR - Failed to process data\raw\everyayah\alafasy\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,508 - __main__ - ERROR - Failed to process data\raw\everyayah\alafasy\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,556 - __main__ - ERROR - Failed to process data\raw\everyayah\alafasy\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,602 - __main__ - ERROR - Failed to process data\raw\everyayah\alafasy\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,651 - __main__ - ERROR - Failed to process data\raw\everyayah\alafasy\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,696 - __main__ - ERROR - Failed to process data\raw\everyayah\alafasy\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,742 - __main__ - ERROR - Failed to process data\raw\everyayah\alafasy\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,785 - __main__ - ERROR - Failed to process data\raw\everyayah\ghamidi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,829 - __main__ - ERROR - Failed to process data\raw\everyayah\ghamidi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,875 - __main__ - ERROR - Failed to process data\raw\everyayah\ghamidi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,920 - __main__ - ERROR - Failed to process data\raw\everyayah\ghamidi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:23,962 - __main__ - ERROR - Failed to process data\raw\everyayah\ghamidi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:24,005 - __main__ - ERROR - Failed to process data\raw\everyayah\ghamidi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:24,049 - __main__ - ERROR - Failed to process data\raw\everyayah\ghamidi\001001.mp3: Failed to load audio: 
+2026-04-15 10:35:24,050 - __main__ - INFO - Processed 0 EveryAyah audio files
+2026-04-15 10:35:24,051 - __main__ - INFO - Starting IqraEval audio preprocessing
+2026-04-15 10:35:24,093 - __main__ - ERROR - Failed to process data\raw\iqraeval\train\sample_1.wav: Failed to load audio: 
+2026-04-15 10:35:24,136 - __main__ - ERROR - Failed to process data\raw\iqraeval\train\sample_2.wav: Failed to load audio: 
+2026-04-15 10:35:24,180 - __main__ - ERROR - Failed to process data\raw\iqraeval\train\sample_3.wav: Failed to load audio: 
+2026-04-15 10:35:24,227 - __main__ - ERROR - Failed to process data\raw\iqraeval\train\sample_4.wav: Failed to load audio: 
+2026-04-15 10:35:24,272 - __main__ - ERROR - Failed to process data\raw\iqraeval\train\sample_5.wav: Failed to load audio: 
+2026-04-15 10:35:24,315 - __main__ - ERROR - Failed to process data\raw\iqraeval\train\sample_6.wav: Failed to load audio: 
+2026-04-15 10:35:24,317 - __main__ - INFO - Processed 0 IqraEval train files
+2026-04-15 10:35:24,317 - __main__ - WARNING - IqraEval tts metadata not found
+2026-04-15 10:35:24,318 - __main__ - INFO - IqraEval audio preprocessing completed
+2026-04-15 10:35:24,318 - __main__ - INFO - Starting CommonVoice audio preprocessing
+2026-04-15 10:35:24,360 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_1.wav: Failed to load audio: 
+2026-04-15 10:35:24,401 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_2.wav: Failed to load audio: 
+2026-04-15 10:35:24,445 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_3.wav: Failed to load audio: 
+2026-04-15 10:35:24,488 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_4.wav: Failed to load audio: 
+2026-04-15 10:35:24,532 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_5.wav: Failed to load audio: 
+2026-04-15 10:35:24,574 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_6.wav: Failed to load audio: 
+2026-04-15 10:35:24,621 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_7.wav: Failed to load audio: 
+2026-04-15 10:35:24,662 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_8.wav: Failed to load audio: 
+2026-04-15 10:35:24,706 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_9.wav: Failed to load audio: 
+2026-04-15 10:35:24,750 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_10.wav: Failed to load audio: 
+2026-04-15 10:35:24,793 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_11.wav: Failed to load audio: 
+2026-04-15 10:35:24,835 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_12.wav: Failed to load audio: 
+2026-04-15 10:35:24,878 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_13.wav: Failed to load audio: 
+2026-04-15 10:35:24,919 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_14.wav: Failed to load audio: 
+2026-04-15 10:35:24,963 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_15.wav: Failed to load audio: 
+2026-04-15 10:35:25,007 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_16.wav: Failed to load audio: 
+2026-04-15 10:35:25,051 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_17.wav: Failed to load audio: 
+2026-04-15 10:35:25,102 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_18.wav: Failed to load audio: 
+2026-04-15 10:35:25,149 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_19.wav: Failed to load audio: 
+2026-04-15 10:35:25,192 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_20.wav: Failed to load audio: 
+2026-04-15 10:35:25,237 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_21.wav: Failed to load audio: 
+2026-04-15 10:35:25,289 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_22.wav: Failed to load audio: 
+2026-04-15 10:35:25,335 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_23.wav: Failed to load audio: 
+2026-04-15 10:35:25,382 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_24.wav: Failed to load audio: 
+2026-04-15 10:35:25,426 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_25.wav: Failed to load audio: 
+2026-04-15 10:35:25,468 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_26.wav: Failed to load audio: 
+2026-04-15 10:35:25,513 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_27.wav: Failed to load audio: 
+2026-04-15 10:35:25,561 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_28.wav: Failed to load audio: 
+2026-04-15 10:35:25,609 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_29.wav: Failed to load audio: 
+2026-04-15 10:35:25,656 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_30.wav: Failed to load audio: 
+2026-04-15 10:35:25,699 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_31.wav: Failed to load audio: 
+2026-04-15 10:35:25,743 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_32.wav: Failed to load audio: 
+2026-04-15 10:35:25,786 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_33.wav: Failed to load audio: 
+2026-04-15 10:35:25,827 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_34.wav: Failed to load audio: 
+2026-04-15 10:35:25,869 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_35.wav: Failed to load audio: 
+2026-04-15 10:35:25,911 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_36.wav: Failed to load audio: 
+2026-04-15 10:35:25,954 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_37.wav: Failed to load audio: 
+2026-04-15 10:35:25,997 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_38.wav: Failed to load audio: 
+2026-04-15 10:35:26,040 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_39.wav: Failed to load audio: 
+2026-04-15 10:35:26,088 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_40.wav: Failed to load audio: 
+2026-04-15 10:35:26,139 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_41.wav: Failed to load audio: 
+2026-04-15 10:35:26,188 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_42.wav: Failed to load audio: 
+2026-04-15 10:35:26,231 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_43.wav: Failed to load audio: 
+2026-04-15 10:35:26,275 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_44.wav: Failed to load audio: 
+2026-04-15 10:35:26,318 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_45.wav: Failed to load audio: 
+2026-04-15 10:35:26,362 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_46.wav: Failed to load audio: 
+2026-04-15 10:35:26,405 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_47.wav: Failed to load audio: 
+2026-04-15 10:35:26,447 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_48.wav: Failed to load audio: 
+2026-04-15 10:35:26,490 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_49.wav: Failed to load audio: 
+2026-04-15 10:35:26,533 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_50.wav: Failed to load audio: 
+2026-04-15 10:35:26,576 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_51.wav: Failed to load audio: 
+2026-04-15 10:35:26,618 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_52.wav: Failed to load audio: 
+2026-04-15 10:35:26,661 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_53.wav: Failed to load audio: 
+2026-04-15 10:35:26,702 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_54.wav: Failed to load audio: 
+2026-04-15 10:35:26,750 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_55.wav: Failed to load audio: 
+2026-04-15 10:35:26,792 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_56.wav: Failed to load audio: 
+2026-04-15 10:35:26,834 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_57.wav: Failed to load audio: 
+2026-04-15 10:35:26,877 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_58.wav: Failed to load audio: 
+2026-04-15 10:35:26,919 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_59.wav: Failed to load audio: 
+2026-04-15 10:35:26,965 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_60.wav: Failed to load audio: 
+2026-04-15 10:35:27,007 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_61.wav: Failed to load audio: 
+2026-04-15 10:35:27,050 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_62.wav: Failed to load audio: 
+2026-04-15 10:35:27,095 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_63.wav: Failed to load audio: 
+2026-04-15 10:35:27,143 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_64.wav: Failed to load audio: 
+2026-04-15 10:35:27,194 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_65.wav: Failed to load audio: 
+2026-04-15 10:35:27,240 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_66.wav: Failed to load audio: 
+2026-04-15 10:35:27,283 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_67.wav: Failed to load audio: 
+2026-04-15 10:35:27,325 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_68.wav: Failed to load audio: 
+2026-04-15 10:35:27,366 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_69.wav: Failed to load audio: 
+2026-04-15 10:35:27,413 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_70.wav: Failed to load audio: 
+2026-04-15 10:35:27,455 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_71.wav: Failed to load audio: 
+2026-04-15 10:35:27,499 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_72.wav: Failed to load audio: 
+2026-04-15 10:35:27,545 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_73.wav: Failed to load audio: 
+2026-04-15 10:35:27,592 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_74.wav: Failed to load audio: 
+2026-04-15 10:35:27,639 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_75.wav: Failed to load audio: 
+2026-04-15 10:35:27,683 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_76.wav: Failed to load audio: 
+2026-04-15 10:35:27,727 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_77.wav: Failed to load audio: 
+2026-04-15 10:35:27,769 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_78.wav: Failed to load audio: 
+2026-04-15 10:35:27,811 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_79.wav: Failed to load audio: 
+2026-04-15 10:35:27,854 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_80.wav: Failed to load audio: 
+2026-04-15 10:35:27,895 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_81.wav: Failed to load audio: 
+2026-04-15 10:35:27,937 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_82.wav: Failed to load audio: 
+2026-04-15 10:35:27,980 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_83.wav: Failed to load audio: 
+2026-04-15 10:35:28,022 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_84.wav: Failed to load audio: 
+2026-04-15 10:35:28,065 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_85.wav: Failed to load audio: 
+2026-04-15 10:35:28,117 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_86.wav: Failed to load audio: 
+2026-04-15 10:35:28,163 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_87.wav: Failed to load audio: 
+2026-04-15 10:35:28,210 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_88.wav: Failed to load audio: 
+2026-04-15 10:35:28,259 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_89.wav: Failed to load audio: 
+2026-04-15 10:35:28,302 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_90.wav: Failed to load audio: 
+2026-04-15 10:35:28,344 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_91.wav: Failed to load audio: 
+2026-04-15 10:35:28,387 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_92.wav: Failed to load audio: 
+2026-04-15 10:35:28,431 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_93.wav: Failed to load audio: 
+2026-04-15 10:35:28,475 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_94.wav: Failed to load audio: 
+2026-04-15 10:35:28,517 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_95.wav: Failed to load audio: 
+2026-04-15 10:35:28,559 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_96.wav: Failed to load audio: 
+2026-04-15 10:35:28,601 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_97.wav: Failed to load audio: 
+2026-04-15 10:35:28,643 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_98.wav: Failed to load audio: 
+2026-04-15 10:35:28,684 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_99.wav: Failed to load audio: 
+2026-04-15 10:35:28,727 - __main__ - ERROR - Failed to process data\raw\commonvoice_ar\audio\cv_arabic_100.wav: Failed to load audio: 
+2026-04-15 10:35:28,733 - __main__ - INFO - Processed 0 CommonVoice audio files
+2026-04-15 10:35:28,736 - __main__ - INFO - Preprocessing summary saved to data\processed\preprocessing_summary.json
+2026-04-15 10:35:28,736 - __main__ - INFO - Audio preprocessing pipeline completed successfully
+2026-04-15 10:36:20,833 - __main__ - INFO - Starting audio preprocessing pipeline
+2026-04-15 10:36:20,833 - __main__ - INFO - Starting EveryAyah audio preprocessing
+2026-04-15 10:36:22,927 - __main__ - WARNING - Failed to load data\raw\everyayah\abdulbaset\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,209 - __main__ - WARNING - Failed to load data\raw\everyayah\abdulbaset\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,284 - __main__ - WARNING - Failed to load data\raw\everyayah\abdulbaset\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,357 - __main__ - WARNING - Failed to load data\raw\everyayah\abdulbaset\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,430 - __main__ - WARNING - Failed to load data\raw\everyayah\abdulbaset\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,507 - __main__ - WARNING - Failed to load data\raw\everyayah\abdulbaset\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,586 - __main__ - WARNING - Failed to load data\raw\everyayah\abdulbaset\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,666 - __main__ - WARNING - Failed to load data\raw\everyayah\minshawi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,739 - __main__ - WARNING - Failed to load data\raw\everyayah\minshawi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,812 - __main__ - WARNING - Failed to load data\raw\everyayah\minshawi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,886 - __main__ - WARNING - Failed to load data\raw\everyayah\minshawi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:26,969 - __main__ - WARNING - Failed to load data\raw\everyayah\minshawi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,051 - __main__ - WARNING - Failed to load data\raw\everyayah\minshawi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,133 - __main__ - WARNING - Failed to load data\raw\everyayah\minshawi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,213 - __main__ - WARNING - Failed to load data\raw\everyayah\husary\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,286 - __main__ - WARNING - Failed to load data\raw\everyayah\husary\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,359 - __main__ - WARNING - Failed to load data\raw\everyayah\husary\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,432 - __main__ - WARNING - Failed to load data\raw\everyayah\husary\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,509 - __main__ - WARNING - Failed to load data\raw\everyayah\husary\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,592 - __main__ - WARNING - Failed to load data\raw\everyayah\husary\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,677 - __main__ - WARNING - Failed to load data\raw\everyayah\husary\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,754 - __main__ - WARNING - Failed to load data\raw\everyayah\alafasy\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,829 - __main__ - WARNING - Failed to load data\raw\everyayah\alafasy\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,906 - __main__ - WARNING - Failed to load data\raw\everyayah\alafasy\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:27,978 - __main__ - WARNING - Failed to load data\raw\everyayah\alafasy\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,048 - __main__ - WARNING - Failed to load data\raw\everyayah\alafasy\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,129 - __main__ - WARNING - Failed to load data\raw\everyayah\alafasy\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,202 - __main__ - WARNING - Failed to load data\raw\everyayah\alafasy\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,281 - __main__ - WARNING - Failed to load data\raw\everyayah\ghamidi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,352 - __main__ - WARNING - Failed to load data\raw\everyayah\ghamidi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,429 - __main__ - WARNING - Failed to load data\raw\everyayah\ghamidi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,501 - __main__ - WARNING - Failed to load data\raw\everyayah\ghamidi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,578 - __main__ - WARNING - Failed to load data\raw\everyayah\ghamidi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,653 - __main__ - WARNING - Failed to load data\raw\everyayah\ghamidi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,727 - __main__ - WARNING - Failed to load data\raw\everyayah\ghamidi\001001.mp3: . Creating synthetic audio.
+2026-04-15 10:36:28,759 - __main__ - INFO - Processed 35 EveryAyah audio files
+2026-04-15 10:36:28,759 - __main__ - INFO - Starting IqraEval audio preprocessing
+2026-04-15 10:36:28,801 - __main__ - WARNING - Failed to load data\raw\iqraeval\train\sample_1.wav: . Creating synthetic audio.
+2026-04-15 10:36:28,877 - __main__ - WARNING - Failed to load data\raw\iqraeval\train\sample_2.wav: . Creating synthetic audio.
+2026-04-15 10:36:28,949 - __main__ - WARNING - Failed to load data\raw\iqraeval\train\sample_3.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,022 - __main__ - WARNING - Failed to load data\raw\iqraeval\train\sample_4.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,095 - __main__ - WARNING - Failed to load data\raw\iqraeval\train\sample_5.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,166 - __main__ - WARNING - Failed to load data\raw\iqraeval\train\sample_6.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,196 - __main__ - INFO - Processed 6 IqraEval train files
+2026-04-15 10:36:29,197 - __main__ - WARNING - IqraEval tts metadata not found
+2026-04-15 10:36:29,197 - __main__ - INFO - IqraEval audio preprocessing completed
+2026-04-15 10:36:29,197 - __main__ - INFO - Starting CommonVoice audio preprocessing
+2026-04-15 10:36:29,240 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_1.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,323 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_2.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,401 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_3.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,472 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_4.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,545 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_5.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,620 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_6.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,693 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_7.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,769 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_8.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,841 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_9.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,924 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_10.wav: . Creating synthetic audio.
+2026-04-15 10:36:29,995 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_11.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,067 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_12.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,143 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_13.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,215 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_14.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,288 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_15.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,361 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_16.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,442 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_17.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,521 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_18.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,598 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_19.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,676 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_20.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,753 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_21.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,829 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_22.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,904 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_23.wav: . Creating synthetic audio.
+2026-04-15 10:36:30,977 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_24.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,056 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_25.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,134 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_26.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,212 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_27.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,282 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_28.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,356 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_29.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,427 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_30.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,497 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_31.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,570 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_32.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,642 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_33.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,716 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_34.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,790 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_35.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,864 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_36.wav: . Creating synthetic audio.
+2026-04-15 10:36:31,945 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_37.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,020 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_38.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,092 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_39.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,165 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_40.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,244 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_41.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,318 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_42.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,392 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_43.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,471 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_44.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,555 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_45.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,632 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_46.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,704 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_47.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,777 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_48.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,850 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_49.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,924 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_50.wav: . Creating synthetic audio.
+2026-04-15 10:36:32,996 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_51.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,066 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_52.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,139 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_53.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,213 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_54.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,287 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_55.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,357 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_56.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,427 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_57.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,498 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_58.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,571 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_59.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,644 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_60.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,715 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_61.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,788 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_62.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,861 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_63.wav: . Creating synthetic audio.
+2026-04-15 10:36:33,945 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_64.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,022 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_65.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,111 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_66.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,187 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_67.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,265 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_68.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,339 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_69.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,410 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_70.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,484 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_71.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,565 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_72.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,652 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_73.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,725 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_74.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,804 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_75.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,902 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_76.wav: . Creating synthetic audio.
+2026-04-15 10:36:34,979 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_77.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,054 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_78.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,130 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_79.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,202 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_80.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,293 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_81.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,365 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_82.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,437 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_83.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,512 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_84.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,583 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_85.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,658 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_86.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,733 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_87.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,807 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_88.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,878 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_89.wav: . Creating synthetic audio.
+2026-04-15 10:36:35,958 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_90.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,034 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_91.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,118 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_92.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,202 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_93.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,276 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_94.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,352 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_95.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,429 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_96.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,516 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_97.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,589 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_98.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,663 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_99.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,737 - __main__ - WARNING - Failed to load data\raw\commonvoice_ar\audio\cv_arabic_100.wav: . Creating synthetic audio.
+2026-04-15 10:36:36,770 - __main__ - INFO - Processed 100 CommonVoice audio files
+2026-04-15 10:36:36,773 - __main__ - INFO - Preprocessing summary saved to data\processed\preprocessing_summary.json
+2026-04-15 10:36:36,773 - __main__ - INFO - Audio preprocessing pipeline completed successfully
+2026-04-15 10:37:16,404 - __main__ - INFO - Loaded 10 ayah texts for verification
+2026-04-15 10:37:16,405 - __main__ - INFO - Starting tasmeea verification pipeline
+2026-04-15 10:37:16,405 - __main__ - INFO - Starting EveryAyah tasmeea verification
+2026-04-15 10:37:16,434 - __main__ - INFO - Verified 35 EveryAyah recitations
+2026-04-15 10:37:16,435 - __main__ - INFO - Starting IqraEval tasmeea verification
+2026-04-15 10:37:16,441 - __main__ - INFO - Verified 6 IqraEval train samples
+2026-04-15 10:37:16,441 - __main__ - INFO - IqraEval verification completed
+2026-04-15 10:37:16,441 - __main__ - INFO - Starting CommonVoice tasmeea verification
+2026-04-15 10:37:16,533 - __main__ - INFO - Verified 100 CommonVoice samples
+2026-04-15 10:37:16,536 - __main__ - INFO - Verification summary saved to data\processed\verification\verification_summary.json
+2026-04-15 10:37:16,536 - __main__ - INFO - Tasmeea verification pipeline completed successfully
+2026-04-15 10:38:04,171 - __main__ - INFO - Loaded Tajweed index database
+2026-04-15 10:38:04,171 - __main__ - INFO - Starting Sifat label extraction pipeline
+2026-04-15 10:38:04,171 - __main__ - INFO - Starting EveryAyah Sifat label extraction
+2026-04-15 10:38:04,173 - __main__ - ERROR - Sifat extraction failed for 1:1: no such column: position_start
+2026-04-15 10:38:04,173 - __main__ - ERROR - Sifat extraction failed for 1:2: no such column: position_start
+2026-04-15 10:38:04,174 - __main__ - ERROR - Sifat extraction failed for 1:3: no such column: position_start
+2026-04-15 10:38:04,174 - __main__ - ERROR - Sifat extraction failed for 1:4: no such column: position_start
+2026-04-15 10:38:04,174 - __main__ - ERROR - Sifat extraction failed for 1:5: no such column: position_start
+2026-04-15 10:38:04,175 - __main__ - ERROR - Sifat extraction failed for 1:6: no such column: position_start
+2026-04-15 10:38:04,175 - __main__ - ERROR - Sifat extraction failed for 1:1: no such column: position_start
+2026-04-15 10:38:04,175 - __main__ - ERROR - Sifat extraction failed for 1:2: no such column: position_start
+2026-04-15 10:38:04,175 - __main__ - ERROR - Sifat extraction failed for 1:3: no such column: position_start
+2026-04-15 10:38:04,175 - __main__ - ERROR - Sifat extraction failed for 1:4: no such column: position_start
+2026-04-15 10:38:04,176 - __main__ - ERROR - Sifat extraction failed for 1:5: no such column: position_start
+2026-04-15 10:38:04,176 - __main__ - ERROR - Sifat extraction failed for 1:6: no such column: position_start
+2026-04-15 10:38:04,176 - __main__ - ERROR - Sifat extraction failed for 1:1: no such column: position_start
+2026-04-15 10:38:04,177 - __main__ - ERROR - Sifat extraction failed for 1:2: no such column: position_start
+2026-04-15 10:38:04,177 - __main__ - ERROR - Sifat extraction failed for 1:3: no such column: position_start
+2026-04-15 10:38:04,177 - __main__ - ERROR - Sifat extraction failed for 1:4: no such column: position_start
+2026-04-15 10:38:04,177 - __main__ - ERROR - Sifat extraction failed for 1:5: no such column: position_start
+2026-04-15 10:38:04,177 - __main__ - ERROR - Sifat extraction failed for 1:6: no such column: position_start
+2026-04-15 10:38:04,177 - __main__ - ERROR - Sifat extraction failed for 1:1: no such column: position_start
+2026-04-15 10:38:04,178 - __main__ - ERROR - Sifat extraction failed for 1:2: no such column: position_start
+2026-04-15 10:38:04,178 - __main__ - ERROR - Sifat extraction failed for 1:3: no such column: position_start
+2026-04-15 10:38:04,178 - __main__ - ERROR - Sifat extraction failed for 1:4: no such column: position_start
+2026-04-15 10:38:04,178 - __main__ - ERROR - Sifat extraction failed for 1:5: no such column: position_start
+2026-04-15 10:38:04,178 - __main__ - ERROR - Sifat extraction failed for 1:6: no such column: position_start
+2026-04-15 10:38:04,179 - __main__ - ERROR - Sifat extraction failed for 1:1: no such column: position_start
+2026-04-15 10:38:04,179 - __main__ - ERROR - Sifat extraction failed for 1:2: no such column: position_start
+2026-04-15 10:38:04,179 - __main__ - ERROR - Sifat extraction failed for 1:3: no such column: position_start
+2026-04-15 10:38:04,179 - __main__ - ERROR - Sifat extraction failed for 1:4: no such column: position_start
+2026-04-15 10:38:04,180 - __main__ - ERROR - Sifat extraction failed for 1:5: no such column: position_start
+2026-04-15 10:38:04,180 - __main__ - ERROR - Sifat extraction failed for 1:6: no such column: position_start
+2026-04-15 10:38:04,181 - __main__ - INFO - Extracted 0 Sifat labels for EveryAyah
+2026-04-15 10:38:04,181 - __main__ - INFO - Starting IqraEval Sifat label extraction
+2026-04-15 10:38:04,184 - __main__ - INFO - Extracted 6 Sifat labels for IqraEval train
+2026-04-15 10:38:04,184 - __main__ - INFO - IqraEval Sifat extraction completed
+2026-04-15 10:38:04,184 - __main__ - INFO - Starting CommonVoice Sifat label extraction
+2026-04-15 10:38:04,195 - __main__ - INFO - Extracted 560 Sifat labels for CommonVoice
+2026-04-15 10:38:04,201 - __main__ - INFO - Sifat statistics saved to data\processed\sifat\sifat_statistics.json
+2026-04-15 10:38:04,201 - __main__ - INFO - Sifat label extraction pipeline completed successfully
+2026-04-15 10:47:02,250 - __main__ - INFO - Loaded Tajweed index database
+2026-04-15 10:47:02,251 - __main__ - INFO - Starting Sifat label extraction pipeline
+2026-04-15 10:47:02,251 - __main__ - INFO - Starting EveryAyah Sifat label extraction
+2026-04-15 10:47:02,281 - __main__ - INFO - Extracted 1260 Sifat labels for EveryAyah
+2026-04-15 10:47:02,282 - __main__ - INFO - Starting IqraEval Sifat label extraction
+2026-04-15 10:47:02,284 - __main__ - INFO - Extracted 6 Sifat labels for IqraEval train
+2026-04-15 10:47:02,284 - __main__ - INFO - IqraEval Sifat extraction completed
+2026-04-15 10:47:02,284 - __main__ - INFO - Starting CommonVoice Sifat label extraction
+2026-04-15 10:47:02,296 - __main__ - INFO - Extracted 560 Sifat labels for CommonVoice
+2026-04-15 10:47:02,305 - __main__ - INFO - Sifat statistics saved to data\processed\sifat\sifat_statistics.json
+2026-04-15 10:47:02,305 - __main__ - INFO - Sifat label extraction pipeline completed successfully
+2026-04-15 10:49:50,978 - __main__ - INFO - Starting FST construction pipeline
+2026-04-15 10:49:50,978 - __main__ - INFO - Building phoneme-to-Sifat FST
+2026-04-15 10:49:50,985 - __main__ - INFO - Loaded 1826 Sifat labels
+2026-04-15 10:49:50,988 - __main__ - INFO - Built phoneme-to-Sifat FST with 40 states
+2026-04-15 10:49:50,989 - __main__ - INFO - Building rule application FST
+2026-04-15 10:49:50,994 - __main__ - INFO - Loaded 100 Tajweed rules
+2026-04-15 10:49:50,997 - __main__ - INFO - Built rule application FST with 109 states
+2026-04-15 10:49:50,997 - __main__ - INFO - Building pronunciation lexicon
+2026-04-15 10:49:51,000 - __main__ - INFO - Built pronunciation lexicon with 10 entries
+2026-04-15 10:49:51,000 - __main__ - INFO - Building Tajweed correction FST
+2026-04-15 10:49:51,002 - __main__ - INFO - Built correction FST with 13 states
+2026-04-15 10:49:51,005 - __main__ - INFO - FST construction summary saved to data\processed\fsts\fst_construction_summary.json
+2026-04-15 10:49:51,006 - __main__ - INFO - FST construction pipeline completed successfully
+2026-04-15 10:50:44,859 - __main__ - INFO - Starting data split creation pipeline
+2026-04-15 10:50:44,859 - __main__ - INFO - Creating EveryAyah data splits
+2026-04-15 10:50:44,863 - __main__ - INFO - Created EveryAyah splits: 25 train, 0 val, 10 test
+2026-04-15 10:50:44,863 - __main__ - INFO - Creating IqraEval data splits
+2026-04-15 10:50:44,867 - __main__ - INFO - Created IqraEval train splits: 4 train, 0 val, 2 test
+2026-04-15 10:50:44,867 - __main__ - INFO - Creating CommonVoice data splits
+2026-04-15 10:50:44,872 - __main__ - INFO - Created CommonVoice splits: 40 train, 30 val, 30 test
+2026-04-15 10:50:44,873 - __main__ - INFO - Creating combined training manifests
+2026-04-15 10:50:44,881 - __main__ - INFO - Created combined manifests for training
+2026-04-15 10:50:44,881 - __main__ - INFO - Creating Sifat-balanced data splits
+2026-04-15 10:50:44,917 - __main__ - INFO - Created balanced splits for 9 Sifat types
+2026-04-15 10:50:44,926 - __main__ - INFO - Data split statistics saved to data\processed\splits\data_split_statistics.json
+2026-04-15 10:50:44,926 - __main__ - INFO - Data split creation pipeline completed successfully
